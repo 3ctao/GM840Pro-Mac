@@ -1,4 +1,4 @@
-# GM840 Pro 灯控（macOS）
+# 新贵 Newmen GM840 Pro 灯控（macOS）
 
 [![Build](https://github.com/3ctao/GM840Pro-Mac/actions/workflows/build.yml/badge.svg)](https://github.com/3ctao/GM840Pro-Mac/actions/workflows/build.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
