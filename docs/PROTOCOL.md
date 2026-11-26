@@ -1,5 +1,7 @@
 # GM840 Pro 灯控协议逆向成果（截至 2026-11-17）
 
+> 说明：以下结论来自对官方 Windows 驱动与键盘之间 USB 通信的互操作性研究（USB 抓包与协议分析）。仓库不包含也不分发官方驱动、固件、厂商二进制或原始抓包；相关版权归 Newmen 新贵所有。
+
 ## 传输层（已验证）
 - 设备: VID 0x12C9 PID 0x6004（有线），接口 1（bInterfaceNumber=1）是灯控通道
 - SET_REPORT: bmRequestType=0x21, bRequest=0x09, wValue=0x0300|报告ID, wIndex=1
