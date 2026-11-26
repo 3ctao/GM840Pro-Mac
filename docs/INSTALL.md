@@ -11,6 +11,8 @@ Release 里的 `GM840Pro-Mac-1.0.0.zip` 包含：
 - `THIRD_PARTY_NOTICES.md`
 - `libusb-COPYING.txt`
 
+构建环境为 **Apple M4 Pro（Apple Silicon / M 系列）**，Release 包为 arm64；Intel Mac 需要从源码构建。
+
 解压后把 App 拖到“应用程序”即可。这个包**没有 Apple 公证**，首次打开可能被 Gatekeeper 拦截：
 
 1. 在 Finder 中右键 App，选择“打开”；

@@ -34,7 +34,7 @@
 - 有线 USB 连接键盘（App 的实时配置只支持有线）。
 - 从源码构建需要 Xcode Command Line Tools、Swift 5.9+、Homebrew、`libusb`、`pkg-config`。
 
-当前默认构建产物是 **arm64**（Apple Silicon）。源码可以在 Intel Mac 上重新构建，但仓库不附带 universal 预编译包。
+本项目在 **Apple M4 Pro（Apple Silicon / M 系列）** Mac 上开发和构建，当前默认构建产物是 **arm64**（Apple Silicon）。Intel Mac 可以尝试从源码构建，但未在 Intel 实机验证；仓库不附带 universal 预编译包。
 
 ## 从源码构建
 

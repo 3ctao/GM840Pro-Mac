@@ -28,7 +28,7 @@ USB 通信协议来自对官方 Windows 驱动与键盘之间通信的互操作�
 - 逐键颜色 R11 只能写、不能读回；App 用本地表保留。
 - 多步宏里的组合修饰键仍有限制；单步组合键走 R9。
 - 没有 Apple Developer ID 公证；Gatekeeper 可能拦截下载的 `.app`。
-- 当前只提供 arm64 预编译包；Intel Mac 请从源码构建。
+- 当前只提供 arm64 预编译包；开发和构建环境为 Apple M4 Pro（Apple Silicon / M 系列），Intel Mac 未实机验证，请从源码构建。
 
 ## 许可证
 

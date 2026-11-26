@@ -59,9 +59,10 @@ Apple Developer Program account.
 
 ## Architecture and build matrix
 
+- Development and build environment: Apple M4 Pro (Apple Silicon, M-series), macOS 13+ target.
 - Default build: arm64 (Apple Silicon), macOS 13+.
-- Intel users can build from source on an Intel Mac; the repo does not ship a
-  universal binary.
+- Intel users can build from source on an Intel Mac; it has not been verified on
+  Intel hardware, and the repo does not ship a universal binary.
 - `GM840StagePrototype` is not part of this repository; the app is the
   supported target.
 - `gm840ctl` is built by `swift build` but is a developer/debug tool. It can
