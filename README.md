@@ -52,7 +52,11 @@ dist/GM840 Pro 灯控.app
 swift run GM840CoreChecks
 ```
 
-更完整的构建说明见 [`docs/BUILD.md`](docs/BUILD.md)。
+更完整的构建说明见 [`docs/BUILD.md`](docs/BUILD.md)；Release 下载与首次打开说明见 [`docs/INSTALL.md`](docs/INSTALL.md)。
+
+## 下载
+
+GitHub Releases 提供 `GM840Pro-Mac-1.0.0.zip`（arm64、ad-hoc 签名、未公证），适合不想装 Xcode 的用户；首次打开需右键 App → 打开。推荐从源码构建，尤其是 Intel Mac。
 
 ## 使用
 
