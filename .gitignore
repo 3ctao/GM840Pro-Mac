@@ -1,0 +1,41 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Xcode / SwiftPM
+.build/
+.swiftpm/
+DerivedData/
+*.xcuserstate
+xcuserdata/
+*.xccheckout
+*.xcscmblueprint
+
+# Build outputs
+dist/
+*.app
+*.dmg
+*.zip
+*.pkg
+
+# Runtime / research artifacts
+*.pcap
+*.pcapng
+*.log
+*.bin
+*.profraw
+*.profdata
+
+# Secrets and local config
+.env
+.env.*
+*.key
+*.pem
+*.p12
+*.mobileprovision
+
+# Editors
+.idea/
+.vscode/
+*.swp

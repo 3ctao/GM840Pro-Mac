@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "GM840 Pro 灯控 (macOS)"
+abstract: "Unofficial macOS configuration utility for the Newmen GM840 Pro keyboard: lighting, per-key RGB, remapping, macros and profiles over USB."
+authors:
+  - name: "Xutao Zhang"
+version: 1.0.0
+date-released: 2026-11-26
+license: MIT
+type: software

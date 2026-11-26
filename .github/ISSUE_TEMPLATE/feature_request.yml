@@ -1,0 +1,36 @@
+name: Feature request
+description: Suggest a feature or protocol improvement.
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem
+      description: What are you trying to do that the app does not support?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed solution
+    validations:
+      required: true
+  - type: input
+    id: keyboard
+    attributes:
+      label: Keyboard model and firmware
+      placeholder: "GM840 Pro, firmware version if known"
+    validations:
+      required: true
+  - type: dropdown
+    id: mode
+    attributes:
+      label: Connection mode
+      options:
+        - Wired USB
+        - Bluetooth
+        - 2.4G receiver
+        - Not applicable
+    validations:
+      required: true

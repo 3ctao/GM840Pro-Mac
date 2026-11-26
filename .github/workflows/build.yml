@@ -1,0 +1,43 @@
+name: Build
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: macos-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Install dependencies
+        run: brew install libusb pkg-config
+
+      - name: Show toolchain
+        run: |
+          swift --version
+          pkg-config --modversion libusb-1.0
+
+      - name: Build
+        run: swift build -c release
+
+      - name: Core checks
+        run: swift run GM840CoreChecks
+
+      - name: Package app
+        run: bash Scripts/build_app.sh
+
+      - name: Verify signature
+        run: codesign --verify --deep --strict "dist/GM840 Pro 灯控.app"
+
+      - name: Upload app bundle
+        uses: actions/upload-artifact@v4
+        with:
+          name: GM840-Pro-Control-app
+          path: "dist/GM840 Pro 灯控.app"
+          if-no-files-found: error
